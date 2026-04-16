@@ -77,7 +77,8 @@ void insertMap(HashMap * map, char * key, void * value) {
                 pos = (pos+1) % map->capacity;
                 if(map->buckets[pos] != NULL)
                 {
-                    
+                    map->buckets[pos] = dato;
+                    map->current = pos;
                 }
             }
     }
