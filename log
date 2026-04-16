@@ -140,3 +140,24 @@ hashmap.c:72:41: error: request for member ‘value’ in something not a struct
    72 |                 map->current = dato->key->value;
       |                                         ^~
 14e0c23
+Thu Apr 16 08:30:55 PM UTC 2026: 
+ hashmap.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:72:30: error: assignment to ‘long int’ from ‘Pair *’ makes integer from pointer without a cast [-Wint-conversion]
+   72 |                 map->current = map->buckets[pos]
+      |                              ^
+hashmap.c:72:49: error: expected ‘;’ before ‘}’ token
+   72 |                 map->current = map->buckets[pos]
+      |                                                 ^
+      |                                                 ;
+   73 | 
+   74 |             }
+      |             ~                                    
+hashmap.c:65:11: error: unused variable ‘dato’ [-Werror=unused-variable]
+   65 |     Pair *dato = createPair(key, value);
+      |           ^~~~
+cc1: all warnings being treated as errors
+f997b64
