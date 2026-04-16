@@ -69,7 +69,7 @@ void insertMap(HashMap * map, char * key, void * value) {
         {
             if(map->buckets[pos] == NULL)
             {
-                map->current = map->buckets[pos]
+                map->current = map->buckets[pos];
                 
             }
             pos = (pos+1) % map->capacity;
