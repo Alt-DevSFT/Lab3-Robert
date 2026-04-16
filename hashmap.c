@@ -46,6 +46,8 @@ int is_equal(void* key1, void* key2){
 
 HashMap * createMap(long capacity) {
 
+    
+    
     return NULL;
 }
 
@@ -59,6 +61,18 @@ HashMap * createMap(long capacity) {
 // No inserte claves repetidas. Recuerde que el arreglo es circular. Recuerde actualizar la variable size.
 
 void insertMap(HashMap * map, char * key, void * value) {
+
+    Pair *dato = createPair(key, value)
+    large *pos = hash(key, value);
+    
+    while(map->buckets[pos] != NULL)
+        {
+            if(map->buckets[pos] == NULL)
+            {
+                map->current = dato->key->value;
+            }
+            
+        }
 
 }
 
