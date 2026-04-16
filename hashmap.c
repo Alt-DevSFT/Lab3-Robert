@@ -65,15 +65,22 @@ void insertMap(HashMap * map, char * key, void * value) {
     Pair *dato = createPair(key, value);
     int pos = hash(key, map->capacity);
     
-    while(map->buckets[pos] != NULL)
-        {
-            if(map->buckets[pos] == NULL)
+    if(map->buckets[pos] == NULL || map->buckets[pos]->key == NULL)
+    {
+        map->bucket[pos] = dato;
+        map->current = pos; 
+    }
+    else
+    {
+        while(map->buckets[pos] != NULL)
             {
-                map->current = map->buckets[pos];
-                
+                pos = (pos+1) % map->capacity;
+                if(map->buckets[pos] != NULL)
+                {
+                    
+                }
             }
-            pos = (pos+1) % map->capacity;
-        }
+    }
 
 }
 
