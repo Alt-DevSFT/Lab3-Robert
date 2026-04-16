@@ -114,3 +114,19 @@ hashmap.c:72:41: error: request for member ‘value’ in something not a struct
    72 |                 map->current = dato->key->value;
       |                                         ^~
 2bd7b22
+Thu Apr 16 08:29:34 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:72:41: error: request for member ‘value’ in something not a structure or union
+   72 |                 map->current = dato->key->value;
+      |                                         ^~
+hashmap.c:74:42: error: expected ‘;’ before ‘}’ token
+   74 |             pos = (pos+1) % map->capacity
+      |                                          ^
+      |                                          ;
+   75 |         }
+      |         ~                                 
+8004147
