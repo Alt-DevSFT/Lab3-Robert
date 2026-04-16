@@ -16,3 +16,37 @@ hashmap.c:72:41: error: request for member ‘value’ in something not a struct
    72 |                 map->current = dato->key->value;
       |                                         ^~
 66d8ce9
+Thu Apr 16 08:25:22 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:66:5: error: unknown type name ‘large’
+   66 |     large *pos = hash(key, value);
+      |     ^~~~~
+hashmap.c:66:28: error: passing argument 2 of ‘hash’ makes integer from pointer without a cast [-Wint-conversion]
+   66 |     large *pos = hash(key, value);
+      |                            ^~~~~
+      |                            |
+      |                            void *
+hashmap.c:28:29: note: expected ‘long int’ but argument is of type ‘void *’
+   28 | long hash( char * key, long capacity) {
+      |                        ~~~~~^~~~~~~~
+hashmap.c:66:18: error: initialization of ‘int *’ from ‘long int’ makes pointer from integer without a cast [-Wint-conversion]
+   66 |     large *pos = hash(key, value);
+      |                  ^~~~
+hashmap.c:68:23: error: array subscript is not an integer
+   68 |     while(map->buckets[pos] != NULL)
+      |                       ^
+hashmap.c:70:28: error: array subscript is not an integer
+   70 |             if(map->buckets[pos] == NULL)
+      |                            ^
+hashmap.c:72:41: error: request for member ‘value’ in something not a structure or union
+   72 |                 map->current = dato->key->value;
+      |                                         ^~
+hashmap.c:66:12: error: variable ‘pos’ set but not used [-Werror=unused-but-set-variable]
+   66 |     large *pos = hash(key, value);
+      |            ^~~
+cc1: all warnings being treated as errors
+526c4ba
