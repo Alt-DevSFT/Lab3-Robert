@@ -69,6 +69,7 @@ void insertMap(HashMap * map, char * key, void * value) {
     {
         map->buckets[pos] = dato;
         map->current = pos; 
+        map->size ++;
     }
     else
     {
