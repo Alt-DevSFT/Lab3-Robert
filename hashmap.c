@@ -63,7 +63,7 @@ HashMap * createMap(long capacity) {
 void insertMap(HashMap * map, char * key, void * value) {
 
     Pair *dato = createPair(key, value);
-    long *pos = hash(key, value);
+    long *pos = hash(key, map->capacity);
     
     while(map->buckets[pos] != NULL)
         {
