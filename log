@@ -104,3 +104,13 @@ hashmap.c:66:11: error: variable ‘pos’ set but not used [-Werror=unused-but-
       |           ^~~
 cc1: all warnings being treated as errors
 9df00e5
+Thu Apr 16 08:28:23 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:72:41: error: request for member ‘value’ in something not a structure or union
+   72 |                 map->current = dato->key->value;
+      |                                         ^~
+2bd7b22
