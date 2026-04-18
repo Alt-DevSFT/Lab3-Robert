@@ -111,7 +111,7 @@ Pair * searchMap(HashMap * map,  char * key) {
     for(int i = pos; i < map->capacity; i++)
     {
 
-        if (map->buckets[i]->key == NULL)
+        if (map->buckets[i] == NULL)
         {
             return NULL;
         }
