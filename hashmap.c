@@ -108,7 +108,7 @@ Pair * searchMap(HashMap * map,  char * key) {
 
     int pos = hash(key, map->capacity);
 
-    for(int i = pos; i < map->capacity; i++);
+    for(int i = pos; i < map->capacity; i++)
     {
         if(map->buckets[i]->key == key)
         {

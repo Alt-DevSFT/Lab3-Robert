@@ -385,3 +385,14 @@ hashmap.c:115:40: error: left-hand operand of comma expression has no effect [-W
       |                                        ^
 cc1: all warnings being treated as errors
 c8c1f2c
+Sat Apr 18 06:03:43 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘searchMap’:
+hashmap.c:115:40: error: left-hand operand of comma expression has no effect [-Werror=unused-value]
+  115 |             return map->buckets[i]->key, map->buckets[i]->value;
+      |                                        ^
+cc1: all warnings being treated as errors
+e17d3e7
