@@ -46,7 +46,7 @@ int is_equal(void* key1, void* key2){
 
 HashMap * createMap(long capacity) {
 
-    Hashmap *tabla = NULL;
+    HashMap *tabla = NULL;
     tabla->size = NULL;
     tabla->current = -1; 
     tabla->capacity = NULL;
