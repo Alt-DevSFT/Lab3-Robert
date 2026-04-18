@@ -44,7 +44,10 @@ int is_equal(void* key1, void* key2){
 // Esta función crea una variable de tipo HashMap, inicializa el arreglo de buckets con casillas nulas, inicializa el resto de variables y retorna el mapa. 
 // Inicialice el índice current a -1.
 
-HashMap * createMap(long capacity) {}
+HashMap * createMap(long capacity) {
+
+    return NULL ;
+}
 
 // 2. Implemente la función void insertMap(HashMap * map, char * key, void * value). 
 // Esta función inserta un nuevo dato (key,value) en el mapa y actualiza el índice current a esa posición. 
