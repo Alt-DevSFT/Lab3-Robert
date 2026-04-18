@@ -364,3 +364,24 @@ Sat Apr 18 05:54:48 AM UTC 2026:
  tests:  5|4
 total_score: 20/60
 770b197
+Sat Apr 18 06:02:14 PM UTC 2026: 
+ hashmap.c | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘searchMap’:
+hashmap.c:111:5: error: this ‘for’ clause does not guard... [-Werror=misleading-indentation]
+  111 |     for(int i = pos; i < map->capacity; i++);
+      |     ^~~
+hashmap.c:112:5: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  112 |     {
+      |     ^
+hashmap.c:113:25: error: ‘i’ undeclared (first use in this function)
+  113 |         if(map->buckets[i]->key == key)
+      |                         ^
+hashmap.c:113:25: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:115:40: error: left-hand operand of comma expression has no effect [-Werror=unused-value]
+  115 |             return map->buckets[i]->key, map->buckets[i]->value;
+      |                                        ^
+cc1: all warnings being treated as errors
+c8c1f2c

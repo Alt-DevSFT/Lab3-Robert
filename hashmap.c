@@ -106,7 +106,20 @@ void insertMap(HashMap * map, char * key, void * value) {
 
 Pair * searchMap(HashMap * map,  char * key) {   
 
+    int pos = hash(key, map->capacity);
 
+    for(int i = pos; i < map->capacity; i++);
+    {
+        if(map->buckets[i]->key == key)
+        {
+            return map->buckets[i]->key, map->buckets[i]->value;
+        }
+        else if(map->buckets[i]->key == NULL)
+        {
+            return NULL;
+        }
+    }
+    
     return NULL;
 }
 
