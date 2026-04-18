@@ -421,3 +421,14 @@ Sat Apr 18 06:07:55 PM UTC 2026:
  1 file changed, 1 insertion(+)
  tests:  0|0
 29ca7ec
+Sat Apr 18 06:08:36 PM UTC 2026: 
+ hashmap.c | 2 --
+ 1 file changed, 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘searchMap’:
+hashmap.c:123:1: error: control reaches end of non-void function [-Werror=return-type]
+  123 | }
+      | ^
+cc1: all warnings being treated as errors
+b00b8d3
