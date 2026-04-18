@@ -110,9 +110,9 @@ Pair * searchMap(HashMap * map,  char * key) {
 
     for(int i = pos; i < map->capacity; i++)
     {
-        if(map->buckets[i]->key == key)
+        if(strcmp(map->buckets[i]->key,key) == 0)
         {
-            return map->buckets[i]->key, map->buckets[i]->value;
+            return map->buckets[i];
         }
         else if(map->buckets[i]->key == NULL)
         {
