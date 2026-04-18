@@ -54,7 +54,7 @@ HashMap * createMap(long capacity) {
     tabla->current = -1; 
     tabla->capacity = capacity;
 
-    tabla->buckets = malloc(sizeof(Pair*));
+    tabla->buckets = malloc(sizeof(Pair*) * capacity);
     for(int i = 0; i<capacity; i++)
         {
             tabla->buckets[i] = NULL;
