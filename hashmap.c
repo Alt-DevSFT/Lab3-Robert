@@ -110,14 +110,16 @@ Pair * searchMap(HashMap * map,  char * key) {
 
     for(int i = pos; i < map->capacity; i++)
     {
+
+        if (map->buckets[i]->key == NULL)
+        {
+            return NULL;
+        }
+        
         if(strcmp(map->buckets[i]->key,key) == 0)
         {
             map->current = i;
             return map->buckets[i];
-        }
-        else if(map->buckets[i]->key == NULL)
-        {
-            return NULL;
         }
     }
     return NULL;
