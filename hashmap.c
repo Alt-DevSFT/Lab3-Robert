@@ -112,6 +112,7 @@ Pair * searchMap(HashMap * map,  char * key) {
     {
         if(strcmp(map->buckets[i]->key,key) == 0)
         {
+            map->current = i;
             return map->buckets[i];
         }
         else if(map->buckets[i]->key == NULL)
