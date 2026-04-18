@@ -46,18 +46,13 @@ int is_equal(void* key1, void* key2){
 
 HashMap * createMap(long capacity) {
 
-    HashMap *tabla = NULL;
+    HashMap *tabla = malloc(sizeof(HashMap)); 
+    
     tabla->size = 0;
     tabla->current = -1; 
-    tabla->capacity = 0;
+    tabla->capacity = capacity;
 
-    for(int i = 0; i < capacity; i++)
-        {
-            tabla = malloc(sizeof(HashMap));
-            tabla->capacity ++;
-        }
-    
-    return NULL;
+    return tabla;
 }
 
 // 2. Implemente la función void insertMap(HashMap * map, char * key, void * value). 
