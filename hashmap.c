@@ -176,8 +176,25 @@ Pair * nextMap(HashMap * map) {
 //   e - Inserte los elementos válidos del arreglo old_buckets en el mapa (use la función insertMap que ya implementó).
 
 void enlarge(HashMap * map) {
-    enlarge_called = 1; //no borrar (testing purposes)
 
+    Pair **old_buckets = map->buckets;
+    int old_capacity = map->capacity;
+
+    map->buckets = old_capacity * 2; 
+    map->buckets = (Pair**)malloc(map->capacity, sizeof(Pair));
+
+    map->size = 0;
+
+    for(int i = 0; i < old_capacity; i++)
+        {
+            if(old_buckets[i] != NULL)
+            {
+                insertMap(map, old_buckets[i]->key, old_buckets->value);
+            }
+        }
+
+    
+    enlarge_called = 1; //no borrar (testing purposes)
 
 }
 
