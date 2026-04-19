@@ -590,3 +590,13 @@ Sun Apr 19 10:38:50 PM UTC 2026:
  tests:  13|1
 total_score: 50/60
 9b3ac5b
+Sun Apr 19 10:52:43 PM UTC 2026: 
+ hashmap.c | 18 ++----------------
+ 1 file changed, 2 insertions(+), 16 deletions(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:172:15: error: returning ‘long int’ from a function with return type ‘Pair *’ makes pointer from integer without a cast [-Wint-conversion]
+  172 |     return map->current;
+      |            ~~~^~~~~~~~~
+40c7144
