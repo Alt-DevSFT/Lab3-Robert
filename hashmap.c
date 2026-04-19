@@ -167,6 +167,14 @@ Pair * firstMap(HashMap * map) {
 
 Pair * nextMap(HashMap * map) {
 
+    for(int i = map->current; i < map->capacity; i++)
+        {
+            if(map->buckets[i] != NULL)
+            {
+                return map->buckets[i];
+            }
+        }
+    
     return NULL;
 }
 
