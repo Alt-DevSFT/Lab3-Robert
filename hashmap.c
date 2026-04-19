@@ -181,7 +181,7 @@ void enlarge(HashMap * map) {
     int old_capacity = map->capacity;
 
     map->capacity = old_capacity * 2; 
-    map->buckets = (Pair**)malloc(map->capacity, sizeof(Pair));
+    map->buckets = (Pair**)malloc(sizeof(Pair*) * map->capacity);
 
     map->size = 0;
 
