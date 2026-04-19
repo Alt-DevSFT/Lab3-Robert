@@ -169,7 +169,7 @@ Pair * firstMap(HashMap * map) {
 Pair * nextMap(HashMap * map) {
 
     map->current ++;
-    return map->current;
+    return map->buckets;
     
     return NULL;
 }
