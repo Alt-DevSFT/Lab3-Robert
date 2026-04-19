@@ -189,7 +189,7 @@ void enlarge(HashMap * map) {
         {
             if(old_buckets[i] != NULL)
             {
-                insertMap(map, old_buckets[i]->key, old_buckets->value);
+                insertMap(map, old_buckets[i]->key, old_buckets[i]->value);
             }
         }
 
