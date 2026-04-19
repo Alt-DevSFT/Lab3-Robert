@@ -153,8 +153,15 @@ void eraseMap(HashMap * map,  char * key) {
 // Pair * nextMap(HashMap * map) retorna el siguiente Pair del arreglo buckets a partir índice current. 
 // Recuerde actualizar el índice.
 
-Pair * firstMap(HashMap * map) {
-
+Pair * firstMap(HashMap * map) {  
+        
+    for(int i = 0; i < map->capacity; i++)
+    {
+        if(map->buckets[i] != NULL)
+        {
+            return map->buckets[i];
+        }
+    }
     return NULL;
 }
 
