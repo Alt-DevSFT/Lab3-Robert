@@ -137,10 +137,14 @@ void eraseMap(HashMap * map,  char * key) {
 
     for(int i = pos; i < map->capacity; i++)
     {
-        if(strcmp(map->buckets[i]->key,key) == 0)
+        if(map->buckets[i] != NULL)
         {
-            map->buckets[i]->key = NULL;
-            map->size --; 
+            if(strcmp(map->buckets[i]->key,key) == 0)
+            {
+                map->buckets[i]->key = NULL;
+                map->size --;
+                return;
+            }
         }
     }
 }
