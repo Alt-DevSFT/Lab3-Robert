@@ -448,3 +448,16 @@ Sat Apr 18 06:11:34 PM UTC 2026:
  tests:  8|3
 total_score: 30/60
 0d63dfe
+Sun Apr 19 07:44:12 PM UTC 2026: 
+ hashmap.c | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘eraseMap’:
+hashmap.c:152:12: error: ‘return’ with a value, in function returning void [-Wreturn-mismatch]
+  152 |     return NULL;
+      |            ^~~~
+hashmap.c:134:6: note: declared here
+  134 | void eraseMap(HashMap * map,  char * key) {
+      |      ^~~~~~~~
+97005b4

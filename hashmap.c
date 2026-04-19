@@ -133,6 +133,23 @@ Pair * searchMap(HashMap * map,  char * key) {
 
 void eraseMap(HashMap * map,  char * key) {    
 
+    int pos = hash(key, map->capacity);
+
+    for(int i = pos; i < map->capacity; i++)
+    {
+
+        if (map->buckets[i] == NULL)
+        {
+            map->buckets[i]->key = NULL;
+            return;
+        }
+
+        if(strcmp(map->buckets[i]->key,key) == 0)
+        {
+             
+        }
+    }
+    return NULL;
 
 }
 
