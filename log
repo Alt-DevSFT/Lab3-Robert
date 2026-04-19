@@ -480,3 +480,16 @@ hashmap.c:134:6: note: declared here
   134 | void eraseMap(HashMap * map,  char * key) {
       |      ^~~~~~~~
 36b60e3
+Sun Apr 19 07:45:16 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘eraseMap’:
+hashmap.c:151:12: error: ‘return’ with a value, in function returning void [-Wreturn-mismatch]
+  151 |     return NULL;
+      |            ^~~~
+hashmap.c:134:6: note: declared here
+  134 | void eraseMap(HashMap * map,  char * key) {
+      |      ^~~~~~~~
+03bbf3b

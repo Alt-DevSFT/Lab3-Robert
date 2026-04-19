@@ -140,7 +140,7 @@ void eraseMap(HashMap * map,  char * key) {
 
         if (map->buckets[i] == NULL)
         {
-             return NULL;
+             return;
         }
 
         if(strcmp(map->buckets[i]->key,key) == 0)
