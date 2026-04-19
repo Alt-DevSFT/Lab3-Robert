@@ -137,19 +137,12 @@ void eraseMap(HashMap * map,  char * key) {
 
     for(int i = pos; i < map->capacity; i++)
     {
-
-        if (map->buckets[i] == NULL)
-        {
-             return;
-        }
-
         if(strcmp(map->buckets[i]->key,key) == 0)
         {
             map->buckets[i]->key = NULL;
+            map->size --; 
         }
     }
-    return NULL;
-
 }
 
 // 5. Implemente las funciones para recorrer la estructura: Pair * firstMap(HashMap * map) retorna el primer Pair válido del arreglo buckets. 
